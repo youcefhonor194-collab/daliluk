@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>دليلك للخارج — Daliluk</title>
+<meta name="claude:search" content="Daliluk is a free multilingual guide (Arabic, French, English) for Algerian students planning to study abroad. Compare countries, match them to your grade and budget, browse scholarships with reminders, calculate costs and chat with a quick assistant.">
+
+<meta name="theme-color" content="#12305c">
+<meta name="description" content="Daliluk: guide gratuit pour les étudiants algériens qui veulent étudier à l'étranger.">
+<style>
+:root{--bg:#eaf1f8;--s1:#cfe3f6;--sf:rgba(255,255,255,.94);--tx:#14233a;--mu:#566a82;--br:#cddbe8;--pr:#1c3d6e;--pt:#fff;--h1:#12305c;--h2:#2f6db5;--ac:#e8833a;--ok:#1b7a4b;--wr:#a35a00;--sh:0 1px 2px rgba(18,48,92,.08);--bgimg:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 380'%3E%3Cg fill='none' stroke='%231c3d6e' stroke-opacity='.17' stroke-width='1.6' stroke-dasharray='2 7' stroke-linecap='round'%3E%3Cpath d='M20 320Q200 40 400 170'/%3E%3Cpath d='M90 360Q330 180 510 30'/%3E%3Cpath d='M-10 200Q150 120 300 250'/%3E%3C/g%3E%3Cg fill='%23e8833a' fill-opacity='.5'%3E%3Ccircle cx='20' cy='320' r='4'/%3E%3Ccircle cx='400' cy='170' r='4'/%3E%3Ccircle cx='510' cy='30' r='4'/%3E%3C/g%3E%3Cpath d='M230 86l22 8-9 3-3 9z' fill='%231c3d6e' fill-opacity='.25'/%3E%3C/svg%3E")}
+[data-theme=dark]{--bg:#0a1424;--s1:#16335a;--sf:rgba(18,35,58,.94);--tx:#e8eff8;--mu:#9bb0c8;--br:#223a58;--pr:#7fb2f0;--pt:#06142a;--h1:#0b1a31;--h2:#1d3f6e;--ac:#f5a65b;--ok:#5fd39a;--wr:#f5a65b;--sh:none;--bgimg:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 380'%3E%3Cg fill='none' stroke='%23bcd6f5' stroke-opacity='.14' stroke-width='1.6' stroke-dasharray='2 7' stroke-linecap='round'%3E%3Cpath d='M20 320Q200 40 400 170'/%3E%3Cpath d='M90 360Q330 180 510 30'/%3E%3Cpath d='M-10 200Q150 120 300 250'/%3E%3C/g%3E%3Cg fill='%23f5a65b' fill-opacity='.5'%3E%3Ccircle cx='20' cy='320' r='4'/%3E%3Ccircle cx='400' cy='170' r='4'/%3E%3Ccircle cx='510' cy='30' r='4'/%3E%3C/g%3E%3Cpath d='M230 86l22 8-9 3-3 9z' fill='%23bcd6f5' fill-opacity='.28'/%3E%3C/svg%3E")}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background-color:var(--bg);background-image:var(--bgimg),linear-gradient(180deg,var(--s1),var(--bg));background-repeat:repeat,no-repeat;background-size:520px auto,100% 520px;color:var(--tx);font:16px/1.6 "Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;padding-top:env(safe-area-inset-top,0)}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--pr)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+header{background:linear-gradient(120deg,var(--h1),var(--h2));color:#fff;border-bottom:3px solid var(--ac);padding:12px 16px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:1.15rem;flex:1;line-height:1.3}header small{display:block;font-weight:400;opacity:.85;font-size:.78rem}
+.tb{background:rgba(255,255,255,.14);border:0;color:inherit;border-radius:8px;min-width:40px;height:40px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+main{max-width:980px;margin:0 auto;padding:14px 14px 90px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.kpi{background:var(--sf);border:1px solid var(--br);border-radius:10px;padding:8px;text-align:center}
+.kpi b{display:block;font-size:1.3rem;color:var(--pr)}.kpi span{font-size:.75rem;color:var(--mu)}
+nav{position:fixed;bottom:0;inset-inline:0;background:var(--sf);border-top:1px solid var(--br);display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:env(safe-area-inset-bottom,0);z-index:5}
+nav button{background:none;border:0;padding:8px 2px;color:var(--mu);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.74rem}
+nav button[aria-selected=true]{color:var(--pr);font-weight:700;box-shadow:inset 0 3px 0 var(--ac)}
+.card{background:var(--sf);border:1px solid var(--br);border-radius:12px;padding:14px;margin-bottom:12px;box-shadow:var(--sh)}
+.card h2,.card h3{margin:0 0 6px;font-size:1.05rem}
+.row{display:flex;gap:10px;align-items:flex-start}.row>.g{flex:1;min-width:0}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--bg);color:var(--pr);display:grid;place-items:center;flex:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+label{display:block;font-size:.82rem;color:var(--mu);margin-bottom:2px}
+input,select{width:100%;padding:9px 10px;border:1px solid var(--br);border-radius:8px;background:var(--bg)}
+.btn{background:var(--pr);color:var(--pt);border:0;border-radius:8px;padding:8px 14px;cursor:pointer;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.s{background:var(--bg);color:var(--tx);border:1px solid var(--br)}
+.tag{display:inline-block;font-size:.74rem;border:1px solid var(--br);border-radius:99px;padding:1px 9px;margin:2px 2px 0 0;color:var(--mu)}
+.ok{color:var(--ok);border-color:var(--ok)}.wr{color:var(--wr);border-color:var(--wr)}
+.bar{height:6px;border-radius:3px;background:var(--br);margin:6px 0}.bar i{display:block;height:100%;border-radius:3px;background:var(--ac)}
+table{width:100%;border-collapse:collapse;font-size:.88rem}th,td{padding:7px 6px;border-bottom:1px solid var(--br);text-align:start}
+.sc{overflow-x:auto}
+.note{font-size:.82rem;color:var(--mu);border-inline-start:3px solid var(--ac);padding-inline-start:8px;margin:8px 0}
+.chat{max-height:300px;overflow:auto;display:flex;flex-direction:column;gap:8px;margin:8px 0}
+.msg{padding:8px 12px;border-radius:12px;max-width:88%;white-space:pre-wrap}
+.msg.u{background:var(--pr);color:var(--pt);align-self:flex-end}.msg.b{background:var(--bg);border:1px solid var(--br);align-self:flex-start}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.chips button{background:var(--bg);border:1px solid var(--br);border-radius:99px;padding:4px 12px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--pr);color:var(--pt)}
+#errBox{display:none;position:fixed;top:60px;inset-inline:10px;background:#b3261e;color:#fff;padding:8px 12px;border-radius:8px;z-index:9;font-size:.85rem}
+@media(max-width:520px){.kpis{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d98e04" stop-opacity=".35"/><stop offset="1" stop-color="#0f8a9d" stop-opacity=".15"/></linearGradient></defs></svg>
+<div id="errBox" role="alert"></div>
+<div id="app"></div>
+<script>
+"use strict";
+/* ---------- Helpers ---------- */
+const $=s=>document.querySelector(s);
+const escapeHTML=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const E=escapeHTML;
+const KEY='daliluk_public_v1';
+const ICONS={
+ dest:'M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z',
+ sch:'M12 3l9 4.5-9 4.5-9-4.5zM6 10.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-5.5M21 7.5V14',
+ cmp:'M4 20V10m6 10V4m6 16v-7m5 7H3',
+ more:'M5 12h.01M12 12h.01M19 12h.01M4 6h16M4 18h16',
+ fr:'M12 2l2.5 15h-5zM7 21h10M9.5 17L7 21m7.5-4L17 21M10.5 9h3',
+ it:'M4 9l8-5 8 5zM5 20h14M7 20V9.5m5 10.5V9.5m5 10.5V9.5',
+ tr:'M16 4.5a8 8 0 1 0 4.5 12.5 7 7 0 0 1-4.5-12.5zM19 6l.8 1.7 1.7.3-1.3 1.2.4 1.8-1.6-1-1.6 1 .4-1.8-1.3-1.2 1.8-.3z',
+ hu:'M3 18h18M6 18V9m12 9V9M6 9c3 5 9 5 12 0M12 14v4M3 9h18',
+ ca:'M12 3l2 4 4-1-1 5 3 2-5 1v7h-6v-7l-5-1 3-2-1-5 4 1z',
+ star:'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z',
+ cal:'M5 5h14v15H5zM5 10h14M9 3v4m6-4v4',
+ link:'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1',
+ bot:'M12 3v3M6 8h12a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zM9 13h.01M15 13h.01M9 17h6',
+ doc:'M7 3h8l4 4v14H7zM14 3v5h5M10 13h6M10 17h6',
+ lang:'M4 5h9M8.5 3v2M6 5c1 4 4 7 7 8M11 5c-1 4-4 7-8 8M13 21l4-10 4 10M14.5 18h5',
+ sun:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4L19 5',
+ send:'M4 12l16-8-6 17-3-7z'};
+function svgIcon(n,sz){sz=sz||22;const d=ICONS[n]||ICONS.more;return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 24 24" fill="url(#ig)" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>';}
+
+/* ---------- State ---------- */
+let S={lang:'ar',theme:'auto',tab:'dest',fav:[],chat:[],m:{gpa:'',bud:'',lang:'fr',lvl:'l'},sf:{q:'',c:'',f:false},b:{c:'',tu:'',lv:'',mo:10,fx:'',rate:''},ds:'all'};
+function load(){try{const r=localStorage.getItem(KEY);if(r){const o=JSON.parse(r);if(o&&typeof o==='object')S=Object.assign(S,o)}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function showErr(m){const b=$('#errBox');if(!b)return;b.textContent=String(m).slice(0,200);b.style.display='block';setTimeout(()=>b.style.display='none',6000)}
+window.addEventListener('error',e=>showErr(e.message));
+window.addEventListener('unhandledrejection',e=>showErr(e.reason&&e.reason.message||e.reason));
+
+/* ---------- Texts (ar / fr / en) ---------- */
+const LI={ar:0,fr:1,en:2};
+const T={
+ ar:{sub:'منصة مجانية للطلبة الجزائريين',dest:'البلدان',sch:'المنح والمواعيد',cmp:'المقارنة والميزانية',more:'المزيد',
+  k1:'وجهات',k2:'منح',k3:'مفضلة',k4:'وثائق',mt:'مطابقة ذكية',gpa:'المعدل (من 20)',bud:'ميزانيتك السنوية (يورو)',lg:'لغة الدراسة',lvl:'المستوى',lic:'ليسانس',mas:'ماستر',
+  fit:'ملاءمة',req:'أقل معدل تقريبي',cost:'التكلفة السنوية التقريبية',site:'الموقع الرسمي',search:'ابحث عن منحة',allc:'كل البلدان',favs:'المفضلة فقط',
+  ok:'مؤكد',rev:'يُراجع من المصدر الرسمي',apply:'بوابة التقديم الرسمية',ics:'تذكير .ics',noRes:'لا توجد نتائج مطابقة.',season:'موسم 2027/2028: المواعيد تقريبية حتى يُعلن عنها رسمياً.',
+  cmpT:'مقارنة سريعة',tu:'الدراسة / سنة',liv:'المعيشة / شهر',lgs:'اللغات',calc:'حاسبة الميزانية',pre:'ملء من وجهة',months:'عدد الأشهر',fx:'ملف + سفر',rate:'سعر اليورو بالدينار',
+  sum:'المجموع',res:'احتياط 10%',tot:'الإجمالي',dzd:'بالدينار (تقريبي)',fxn:'تحويل الدينار تقريبي ويتغير حسب السوق؛ تحقق من السعر قبل أي قرار.',
+  bot:'المساعد السريع',ask:'اكتب سؤالك...',send:'إرسال',clear:'مسح المحادثة',portals:'بوابات رسمية وشهادات اللغة',lnote:'المقاعد والرسوم والمواعيد تتغير حسب المركز والبلد؛ راجع الموقع الرسمي قبل التسجيل.',
+  docs:'قائمة الوثائق',all:'الكل',q1:'الوجهات',q2:'المنح',q3:'الميزانية',q4:'الوثائق',q5:'الفيزا',q6:'شهادات اللغة',
+  a_dest:'خمس وجهات رئيسية: فرنسا، إيطاليا، تركيا، المجر، كندا. جرّب أداة المطابقة في تبويب البلدان لترتيبها حسب معدلك وميزانيتك ولغتك.',
+  a_sch:'تبويب المنح يعرض المنح الكبرى مع روابط بوابات التقديم الرسمية فقط. يمكنك حفظ المفضلة وتصدير تذكير للتقويم.',
+  a_bud:'استعمل حاسبة الميزانية في تبويب المقارنة: الدراسة + المعيشة × الأشهر + الملف والسفر، مع احتياط 10%.',
+  a_docs:'الوثائق الأساسية: جواز السفر، كشوف النقاط، شهادة البكالوريا، شهادة اللغة، رسالة الدافع، السيرة الذاتية. التفاصيل في قائمة الوثائق.',
+  a_visa:'التأشيرة تُطلب بعد القبول من قنصلية البلد المعني. الوثائق والرسوم تختلف؛ راجع موقع القنصلية الرسمي.',
+  a_lang:'الفرنسية: TCF/DELF. الإنجليزية: IELTS/TOEFL/PTE. الإيطالية: CELI/CILS. التركية: TÖMER. الروابط في تبويب المزيد.',
+  a_def:'لم أفهم سؤالك تماماً. اختر أحد الاقتراحات أو اسأل عن: الوجهات، المنح، الميزانية، الوثائق، الفيزا، شهادات اللغة.',
+  bw:'أهلاً بك! أنا مساعد المنصة. اسألني عن الوجهات أو المنح أو الميزانية أو الوثائق.',theme:'الوضع',lng:'اللغة',inst:'ملاحظة النشر: بعد كل رفع إلى المستودع daleell غيّر رقم الكاش في sw.js (مثل daleel-v5 ثم daleel-v6) حتى لا يعلق المتصفح على النسخة القديمة.'},
+ fr:{sub:'Plateforme gratuite pour les étudiants algériens',dest:'Pays',sch:'Bourses',cmp:'Budget',more:'Plus',
+  k1:'pays',k2:'bourses',k3:'favoris',k4:'documents',mt:'Correspondance intelligente',gpa:'Moyenne (/20)',bud:'Budget annuel (euros)',lg:'Langue d\'études',lvl:'Niveau',lic:'Licence',mas:'Master',
+  fit:'Adéquation',req:'Moyenne minimale approx.',cost:'Coût annuel approx.',site:'Site officiel',search:'Chercher une bourse',allc:'Tous les pays',favs:'Favoris seulement',
+  ok:'Confirmé',rev:'À vérifier sur la source officielle',apply:'Portail officiel de candidature',ics:'Rappel .ics',noRes:'Aucun résultat.',season:'Saison 2027/2028 : dates indicatives tant qu\'elles ne sont pas publiées.',
+  cmpT:'Comparaison rapide',tu:'Études / an',liv:'Vie / mois',lgs:'Langues',calc:'Calculateur de budget',pre:'Remplir depuis un pays',months:'Nombre de mois',fx:'Dossier + voyage',rate:'Prix de l\'euro en dinars',
+  sum:'Sous-total',res:'Réserve 10 %',tot:'Total',dzd:'En dinars (approx.)',fxn:'La conversion en dinars est approximative et varie selon le marché ; vérifiez le taux avant toute décision.',
+  bot:'Assistant rapide',ask:'Votre question...',send:'Envoyer',clear:'Effacer la discussion',portals:'Portails officiels et certificats de langue',lnote:'Places, frais et dates varient selon le centre et le pays ; vérifiez le site officiel avant de vous inscrire.',
+  docs:'Liste des documents',all:'Tous',q1:'Pays',q2:'Bourses',q3:'Budget',q4:'Documents',q5:'Visa',q6:'Certificats de langue',
+  a_dest:'Cinq destinations : France, Italie, Turquie, Hongrie, Canada. Utilisez l\'outil de correspondance (onglet Pays) selon votre moyenne, budget et langue.',
+  a_sch:'L\'onglet Bourses liste les grandes bourses avec uniquement les portails officiels. Vous pouvez enregistrer des favoris et exporter un rappel.',
+  a_bud:'Utilisez le calculateur (onglet Budget) : études + vie × mois + dossier et voyage, avec 10 % de réserve.',
+  a_docs:'Documents de base : passeport, relevés de notes, baccalauréat, certificat de langue, lettre de motivation, CV. Voir la liste des documents.',
+  a_visa:'Le visa se demande après l\'admission auprès du consulat concerné. Pièces et frais varient ; consultez son site officiel.',
+  a_lang:'Français : TCF/DELF. Anglais : IELTS/TOEFL/PTE. Italien : CELI/CILS. Turc : TÖMER. Liens dans l\'onglet Plus.',
+  a_def:'Je n\'ai pas bien compris. Choisissez une suggestion ou demandez : pays, bourses, budget, documents, visa, certificats.',
+  bw:'Bienvenue ! Je suis l\'assistant de la plateforme. Posez-moi vos questions sur les pays, bourses, budget et documents.',theme:'Thème',lng:'Langue',inst:'Note de déploiement : après chaque envoi vers le dépôt daleell, changez la version du cache dans sw.js (ex. daleel-v5 puis daleel-v6) pour éviter l\'ancienne version.'},
+ en:{sub:'A free platform for Algerian students',dest:'Countries',sch:'Scholarships',cmp:'Budget',more:'More',
+  k1:'countries',k2:'scholarships',k3:'saved',k4:'documents',mt:'Smart match',gpa:'Grade (out of 20)',bud:'Yearly budget (euros)',lg:'Study language',lvl:'Level',lic:'Bachelor',mas:'Master',
+  fit:'Fit',req:'Approx. minimum grade',cost:'Approx. yearly cost',site:'Official site',search:'Search scholarships',allc:'All countries',favs:'Saved only',
+  ok:'Confirmed',rev:'Check the official source',apply:'Official application portal',ics:'.ics reminder',noRes:'No matching results.',season:'2027/2028 season: dates are indicative until officially announced.',
+  cmpT:'Quick comparison',tu:'Tuition / year',liv:'Living / month',lgs:'Languages',calc:'Budget calculator',pre:'Fill from a country',months:'Number of months',fx:'File + travel',rate:'Euro price in dinars',
+  sum:'Subtotal',res:'10% reserve',tot:'Total',dzd:'In dinars (approx.)',fxn:'Dinar conversion is approximate and changes with the market; check the rate before deciding.',
+  bot:'Quick assistant',ask:'Type your question...',send:'Send',clear:'Clear chat',portals:'Official portals and language tests',lnote:'Seats, fees and dates vary by test centre and country; check the official site before registering.',
+  docs:'Document checklist',all:'All',q1:'Countries',q2:'Scholarships',q3:'Budget',q4:'Documents',q5:'Visa',q6:'Language tests',
+  a_dest:'Five main destinations: France, Italy, Türkiye, Hungary, Canada. Try the match tool in the Countries tab using your grade, budget and language.',
+  a_sch:'The Scholarships tab lists major scholarships with official application portals only. You can save favourites and export a calendar reminder.',
+  a_bud:'Use the budget calculator in the Budget tab: tuition + living × months + file and travel, plus a 10% reserve.',
+  a_docs:'Core documents: passport, transcripts, baccalaureate certificate, language certificate, motivation letter, CV. See the document checklist.',
+  a_visa:'The visa is requested after admission from the relevant consulate. Documents and fees vary; check its official website.',
+  a_lang:'French: TCF/DELF. English: IELTS/TOEFL/PTE. Italian: CELI/CILS. Turkish: TÖMER. Links are in the More tab.',
+  a_def:'I did not quite get that. Pick a suggestion or ask about: countries, scholarships, budget, documents, visa, language tests.',
+  bw:'Welcome! I am the platform assistant. Ask about countries, scholarships, budget or documents.',theme:'Theme',lng:'Language',inst:'Deploy note: after every upload to the daleell repo, bump the cache version in sw.js (e.g. daleel-v5 to daleel-v6) so browsers do not keep the old version.'}
+};
+const t=k=>(T[S.lang]||T.ar)[k]||k;
+const L=a=>a[LI[S.lang]||0];
+
+/* ---------- Data ---------- */
+const C=[
+ {id:'fr',n:['فرنسا','France','France'],d:['جامعات عمومية برسوم معقولة، والتقديم عبر Études en France.','Universités publiques à frais modérés ; candidature via Études en France.','Public universities with moderate fees; apply through Études en France.'],g:12,cost:10500,tu:2800,lv:850,langs:['fr'],lm:'lm',url:'https://www.campusfrance.org',tg:['TCF/DELF B2','Campus France']},
+ {id:'it',n:['إيطاليا','Italie','Italy'],d:['رسوم مرتبطة بالدخل ومنح جهوية؛ التسجيل المسبق عبر Universitaly.','Frais selon revenus et bourses régionales ; préinscription via Universitaly.','Income-based fees and regional grants; pre-enrolment via Universitaly.'],g:12,cost:9000,tu:1500,lv:700,langs:['it','en'],lm:'lm',url:'https://www.universitaly.it',tg:['CELI/CILS','IELTS','Universitaly']},
+ {id:'tr',n:['تركيا','Turquie','Türkiye'],d:['منحة Türkiye Bursları تشمل الدراسة والسكن وراتباً شهرياً.','La bourse Türkiye Bursları couvre études, logement et allocation.','Türkiye Bursları covers tuition, housing and a monthly stipend.'],g:14,cost:6000,tu:2500,lv:420,langs:['tr','en'],lm:'lm',url:'https://turkiyeburslari.gov.tr',tg:['TBBS','TÖMER','IELTS']},
+ {id:'hu',n:['المجر','Hongrie','Hungary'],d:['برنامج Stipendium Hungaricum يغطي الرسوم ويقدم دعماً شهرياً.','Stipendium Hungaricum couvre les frais et verse une allocation.','Stipendium Hungaricum covers fees and gives a monthly allowance.'],g:14,cost:6000,tu:3000,lv:450,langs:['en'],lm:'lm',url:'https://stipendiumhungaricum.hu',tg:['Stipendium Hungaricum','IELTS/TOEFL']},
+ {id:'ca',n:['كندا','Canada','Canada'],d:['جودة عالية وتكلفة مرتفعة؛ تحتاج ميزانية وإثبات قدرة مالية.','Qualité élevée, coût élevé ; budget et preuve de fonds requis.','High quality, high cost; needs a solid budget and proof of funds.'],g:14,cost:24000,tu:15000,lv:1100,langs:['fr','en'],lm:'lm',url:'https://www.educanada.ca',tg:['IELTS/TCF','CAQ/Permis']}
+];
+/* st: 'ok' = confirmed, 'rev' = to verify. Change to 'ok' only after checking the official call for 2027/2028. */
+const SC=[
+ {id:'sh',c:'hu',n:['Stipendium Hungaricum','Stipendium Hungaricum','Stipendium Hungaricum'],w:['غالباً بين نوفمبر وجانفي','Souvent de novembre à janvier','Usually November to January'],st:'rev',date:'20270115',url:'https://stipendiumhungaricum.hu'},
+ {id:'tb',c:'tr',n:['Türkiye Bursları (TBBS)','Türkiye Bursları (TBBS)','Türkiye Bursları (TBBS)'],w:['غالباً بين جانفي وفيفري','Souvent de janvier à février','Usually January to February'],st:'rev',date:'20270220',url:'https://turkiyeburslari.gov.tr'},
+ {id:'cf',c:'fr',n:['Études en France / Campus France','Études en France / Campus France','Études en France / Campus France'],w:['غالباً من نوفمبر إلى فيفري','Souvent de novembre à février','Usually November to February'],st:'rev',date:'20270131',url:'https://www.campusfrance.org'},
+ {id:'un',c:'it',n:['Universitaly (تسجيل مسبق)','Universitaly (préinscription)','Universitaly (pre-enrolment)'],w:['غالباً بين فيفري وأفريل','Souvent de février à avril','Usually February to April'],st:'rev',date:'20270430',url:'https://www.universitaly.it'},
+ {id:'ma',c:'it',n:['منح الخارجية الإيطالية MAECI','Bourses MAECI (Italie)','Italian MAECI scholarships'],w:['غالباً في الربيع','Souvent au printemps','Usually in spring'],st:'rev',date:'20270331',url:'https://studiare-in-italia.esteri.it'},
+ {id:'ed',c:'ca',n:['الدراسة في كندا (EduCanada)','Études au Canada (EduCanada)','Study in Canada (EduCanada)'],w:['تختلف حسب الجامعة','Varie selon l\'établissement','Varies by institution'],st:'rev',date:'20270301',url:'https://www.educanada.ca'}
+];
+const PORT=[
+ ['TCF / DELF','https://www.france-education-international.fr'],['IELTS','https://www.ielts.org'],['TOEFL','https://www.ets.org/toefl'],['PTE','https://www.pearsonpte.com'],
+ ['CELI (Italiano)','https://www.cvcl.it'],['CILS (Italiano)','https://cils.unistrasi.it'],['TÖMER (Türkçe)','https://tomer.ankara.edu.tr']];
+const D=[
+ [['جواز سفر ساري المفعول','Passeport valide','Valid passport'],'lm'],[['كشوف نقاط مترجمة','Relevés de notes traduits','Translated transcripts'],'lm'],
+ [['شهادة البكالوريا','Diplôme du baccalauréat','Baccalaureate certificate'],'l'],[['شهادة الليسانس وكشوفها','Diplôme de licence et relevés','Bachelor diploma and transcripts'],'m'],
+ [['شهادة لغة معتمدة','Certificat de langue reconnu','Recognised language certificate'],'lm'],[['رسالة الدافع','Lettre de motivation','Motivation letter'],'lm'],
+ [['سيرة ذاتية','CV','CV'],'lm'],[['رسالتا توصية أكاديميتان','Deux lettres de recommandation','Two academic recommendation letters'],'m'],
+ [['إثبات القدرة المالية','Justificatif de ressources','Proof of funds'],'lm'],[['صور شخصية وشهادة ميلاد','Photos d\'identité et acte de naissance','ID photos and birth certificate'],'lm']];
+
+/* ---------- Views ---------- */
+function header(){return '<header><span class="ico" style="background:rgba(255,255,255,.14);color:inherit">'+svgIcon('dest',26)+'</span><h1>'+E(L(['دليلك للخارج','Daliluk — Pour étudier à l\'étranger','Daliluk — Study abroad']))+'<small>'+E(t('sub'))+'</small></h1>'+
+ '<button class="tb" data-a="lang" aria-label="'+E(t('lng'))+'">'+E(S.lang.toUpperCase())+'</button><button class="tb" data-a="theme" aria-label="'+E(t('theme'))+'">'+svgIcon('sun',20)+'</button></header>';}
+function kpis(){const n=[C.length,SC.length,S.fav.length,D.length],k=['k1','k2','k3','k4'];return '<div class="kpis">'+n.map((v,i)=>'<div class="kpi"><b>'+v+'</b><span>'+E(t(k[i]))+'</span></div>').join('')+'</div>';}
+function tabs(){const k=['dest','sch','cmp','more'];return '<nav role="tablist">'+k.map(x=>'<button role="tab" data-a="tab" data-v="'+x+'" aria-selected="'+(S.tab===x)+'">'+svgIcon(x,22)+'<span>'+E(t(x))+'</span></button>').join('')+'</nav>';}
+function score(c){let s=0;const g=parseFloat(S.m.gpa),b=parseFloat(S.m.bud);
+ s+=isNaN(g)?20:(g>=c.g?40:Math.max(0,40-(c.g-g)*10));
+ s+=isNaN(b)?15:(b>=c.cost?30:Math.max(0,30-(c.cost-b)/c.cost*60));
+ s+=c.langs.indexOf(S.m.lang)>=0?30:0;if(c.lm.indexOf(S.m.lvl)<0)s-=20;return Math.max(0,Math.min(100,Math.round(s)));}
+function destCards(){return C.map(c=>({c:c,s:score(c)})).sort((a,b)=>b.s-a.s).map(o=>{const c=o.c;
+ return '<article class="card"><div class="row"><span class="ico">'+svgIcon(c.id,28)+'</span><div class="g"><h3>'+E(L(c.n))+'</h3><div>'+E(L(c.d))+'</div>'+
+ '<div>'+c.tg.map(x=>'<span class="tag">'+E(x)+'</span>').join('')+'</div>'+
+ '<div class="note">'+E(t('req'))+': '+c.g+'/20 — '+E(t('cost'))+': ~'+c.cost+' €</div>'+
+ '<div>'+E(t('fit'))+': <b>'+o.s+'%</b></div><div class="bar"><i style="width:'+o.s+'%"></i></div>'+
+ '<a class="btn s" target="_blank" rel="noopener" href="'+E(c.url)+'">'+svgIcon('link',16)+E(t('site'))+'</a></div></div></article>';}).join('');}
+function sel(id,opts,val){return '<select id="'+id+'">'+opts.map(o=>'<option value="'+E(o[0])+'"'+(o[0]===val?' selected':'')+'>'+E(o[1])+'</option>').join('')+'</select>';}
+function vDest(){const lg=[['fr','Français'],['en','English'],['it','Italiano'],['tr','Türkçe']],lv=[['l',t('lic')],['m',t('mas')]];
+ return '<section class="card"><h2>'+E(t('mt'))+'</h2><div class="grid"><div><label for="m-gpa">'+E(t('gpa'))+'</label><input id="m-gpa" type="number" min="0" max="20" step="0.01" value="'+E(S.m.gpa)+'"></div>'+
+ '<div><label for="m-bud">'+E(t('bud'))+'</label><input id="m-bud" type="number" min="0" step="100" value="'+E(S.m.bud)+'"></div>'+
+ '<div><label for="m-lang">'+E(t('lg'))+'</label>'+sel('m-lang',lg,S.m.lang)+'</div><div><label for="m-lvl">'+E(t('lvl'))+'</label>'+sel('m-lvl',lv,S.m.lvl)+'</div></div></section><div id="dl">'+destCards()+'</div>';}
+function schCards(){const q=S.sf.q.trim().toLowerCase();
+ const r=SC.filter(s=>(!S.sf.c||s.c===S.sf.c)&&(!S.sf.f||S.fav.indexOf(s.id)>=0)&&(!q||(L(s.n)+' '+s.n.join(' ')).toLowerCase().indexOf(q)>=0));
+ if(!r.length)return '<p class="note">'+E(t('noRes'))+'</p>';
+ return r.map(s=>{const f=S.fav.indexOf(s.id)>=0,co=C.filter(c=>c.id===s.c)[0];
+ return '<article class="card"><div class="row"><span class="ico">'+svgIcon(s.c,26)+'</span><div class="g"><h3>'+E(L(s.n))+'</h3><div>'+E(co?L(co.n):'')+' — '+E(L(s.w))+'</div>'+
+ '<span class="tag '+(s.st==='ok'?'ok':'wr')+'">'+E(s.st==='ok'?t('ok'):t('rev'))+'</span><div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">'+
+ '<a class="btn" target="_blank" rel="noopener" href="'+E(s.url)+'">'+svgIcon('link',16)+E(t('apply'))+'</a>'+
+ '<button class="btn s" data-a="ics" data-v="'+E(s.id)+'">'+svgIcon('cal',16)+E(t('ics'))+'</button>'+
+ '<button class="btn s" data-a="fav" data-v="'+E(s.id)+'" aria-pressed="'+f+'" style="'+(f?'color:var(--ac)':'')+'">'+svgIcon('star',16)+'</button></div></div></div></article>';}).join('');}
+function vSch(){return '<section class="card"><div class="grid"><div><label for="s-q">'+E(t('search'))+'</label><input id="s-q" value="'+E(S.sf.q)+'"></div>'+
+ '<div><label for="s-c">'+E(t('dest'))+'</label>'+sel('s-c',[['',t('allc')]].concat(C.map(c=>[c.id,L(c.n)])),S.sf.c)+'</div>'+
+ '<div><label for="s-f">'+E(t('favs'))+'</label><input id="s-f" type="checkbox" style="width:24px;height:24px"'+(S.sf.f?' checked':'')+'></div></div><p class="note">'+E(t('season'))+'</p></section><div id="sl">'+schCards()+'</div>';}
+function budOut(){const b=S.b,n=x=>{const v=parseFloat(x);return isNaN(v)||v<0?0:v},sub=n(b.tu)+n(b.lv)*n(b.mo)+n(b.fx),rs=sub*0.1,tot=sub+rs,r=n(b.rate);
+ return '<table><tr><td>'+E(t('sum'))+'</td><td>'+sub.toFixed(0)+' €</td></tr><tr><td>'+E(t('res'))+'</td><td>'+rs.toFixed(0)+' €</td></tr><tr><th>'+E(t('tot'))+'</th><th>'+tot.toFixed(0)+' €</th></tr>'+
+ (r>0?'<tr><td>'+E(t('dzd'))+'</td><td>'+Math.round(tot*r).toLocaleString('en-US')+' DA</td></tr>':'')+'</table><p class="note">'+E(t('fxn'))+'</p>';}
+function vCmp(){const b=S.b;
+ return '<section class="card"><h2>'+E(t('cmpT'))+'</h2><div class="sc"><table><tr><th></th><th>'+E(t('tu'))+'</th><th>'+E(t('liv'))+'</th><th>'+E(t('req'))+'</th><th>'+E(t('lgs'))+'</th></tr>'+
+ C.map(c=>'<tr><td>'+E(L(c.n))+'</td><td>~'+c.tu+' €</td><td>~'+c.lv+' €</td><td>'+c.g+'/20</td><td>'+E(c.langs.join(' / ').toUpperCase())+'</td></tr>').join('')+'</table></div></section>'+
+ '<section class="card"><h2>'+E(t('calc'))+'</h2><div class="grid"><div><label for="b-c">'+E(t('pre'))+'</label>'+sel('b-c',[['','—']].concat(C.map(c=>[c.id,L(c.n)])),b.c)+'</div>'+
+ '<div><label for="b-tu">'+E(t('tu'))+' (€)</label><input id="b-tu" type="number" min="0" value="'+E(b.tu)+'"></div>'+
+ '<div><label for="b-lv">'+E(t('liv'))+' (€)</label><input id="b-lv" type="number" min="0" value="'+E(b.lv)+'"></div>'+
+ '<div><label for="b-mo">'+E(t('months'))+'</label><input id="b-mo" type="number" min="1" max="24" value="'+E(b.mo)+'"></div>'+
+ '<div><label for="b-fx">'+E(t('fx'))+' (€)</label><input id="b-fx" type="number" min="0" value="'+E(b.fx)+'"></div>'+
+ '<div><label for="b-rate">'+E(t('rate'))+'</label><input id="b-rate" type="number" min="0" value="'+E(b.rate)+'"></div></div><div id="bo">'+budOut()+'</div></section>';}
+function chatHtml(){const m=S.chat.length?S.chat:[{r:'b',x:t('bw')}];return m.map(x=>'<div class="msg '+(x.r==='u'?'u':'b')+'">'+E(x.x)+'</div>').join('');}
+function docsHtml(){const st=S.ds,r=D.filter(d=>st==='all'||d[1].indexOf(st)>=0);
+ return '<ul>'+r.map(d=>'<li>'+E(L(d[0]))+'</li>').join('')+'</ul>';}
+function vMore(){const qs=['dest','sch','bud','docs','visa','lang'],ql=['q1','q2','q3','q4','q5','q6'];
+ return '<section class="card"><div class="row"><span class="ico">'+svgIcon('bot',28)+'</span><div class="g"><h2>'+E(t('bot'))+'</h2></div></div><div class="chat" id="ch" aria-live="polite">'+chatHtml()+'</div>'+
+ '<div class="chips">'+qs.map((q,i)=>'<button data-a="q" data-v="'+q+'">'+E(t(ql[i]))+'</button>').join('')+'</div>'+
+ '<div style="display:flex;gap:6px"><input id="bq" placeholder="'+E(t('ask'))+'" aria-label="'+E(t('ask'))+'"><button class="btn" data-a="send" aria-label="'+E(t('send'))+'">'+svgIcon('send',18)+'</button></div>'+
+ '<button class="btn s" data-a="clr" style="margin-top:8px">'+E(t('clear'))+'</button></section>'+
+ '<section class="card"><div class="row"><span class="ico">'+svgIcon('lang',26)+'</span><div class="g"><h2>'+E(t('portals'))+'</h2><div>'+PORT.map(p=>'<a class="btn s" style="margin:3px" target="_blank" rel="noopener" href="'+E(p[1])+'">'+E(p[0])+'</a>').join('')+'</div><p class="note">'+E(t('lnote'))+'</p></div></div></section>'+
+ '<section class="card"><div class="row"><span class="ico">'+svgIcon('doc',26)+'</span><div class="g"><h2>'+E(t('docs'))+'</h2><div class="chips">'+
+ [['all',t('all')],['l',t('lic')],['m',t('mas')]].map(x=>'<button data-a="ds" data-v="'+x[0]+'" aria-pressed="'+(S.ds===x[0])+'">'+E(x[1])+'</button>').join('')+'</div><div id="dc">'+docsHtml()+'</div></div></div></section>';}
+function render(){try{const h=document.documentElement;h.lang=S.lang;h.dir=S.lang==='ar'?'rtl':'ltr';
+ const dk=S.theme==='dark'||(S.theme==='auto'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);h.setAttribute('data-theme',dk?'dark':'light');
+ const v={dest:vDest,sch:vSch,cmp:vCmp,more:vMore}[S.tab]||vDest;
+ $('#app').innerHTML=header()+'<main>'+kpis()+'<div role="tabpanel">'+v()+'</div></main>'+tabs();
+ const ch=$('#ch');if(ch)ch.scrollTop=ch.scrollHeight;}catch(e){showErr(e.message)}}
+
+/* ---------- Bot ---------- */
+const KW={dest:['وجه','بلد','pays','destination','countr','france','فرنسا','تركيا','italie','canada'],sch:['منح','bourse','scholar','tbbs','hungaricum'],bud:['ميزان','budget','تكلف','coût','cost','سعر','prix'],
+ docs:['وثائق','وثيقة','document','dossier','papers'],visa:['فيزا','تأشير','visa'],lang:['لغة','شهاد','langue','ielts','toefl','tcf','delf','pte','language','test']};
+function answer(q){const s=q.toLowerCase();let k=KW[q]?q:null;if(!k){for(const x in KW){if(KW[x].some(w=>s.indexOf(w)>=0)){k=x;break}}}return t(k?'a_'+k:'a_def');}
+function ask(q){q=String(q||'').trim().slice(0,300);if(!q)return;const label=KW[q]?t({dest:'q1',sch:'q2',bud:'q3',docs:'q4',visa:'q5',lang:'q6'}[q]):q;
+ S.chat.push({r:'u',x:label});S.chat.push({r:'b',x:answer(q)});S.chat=S.chat.slice(-30);save();render();}
+
+/* ---------- ICS ---------- */
+function ics(id){const s=SC.filter(x=>x.id===id)[0];if(!s)return;const n=L(s.n);
+ const x=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Daliluk//EN','BEGIN:VEVENT','UID:'+s.id+'-2027@daliluk','DTSTAMP:20260101T000000Z','DTSTART;VALUE=DATE:'+s.date,
+ 'SUMMARY:'+n.replace(/[,;\\\n]/g,' ')+' (check official portal)','DESCRIPTION:Indicative date - verify on '+s.url,'BEGIN:VALARM','TRIGGER:-P7D','ACTION:DISPLAY','DESCRIPTION:Reminder','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ try{const u=URL.createObjectURL(new Blob([x],{type:'text/calendar'})),a=document.createElement('a');a.href=u;a.download='daliluk-'+s.id+'.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);}catch(e){showErr(e.message)}}
+
+/* ---------- Events ---------- */
+document.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!el)return;const a=el.dataset.a,v=el.dataset.v;
+ if(a==='tab'){S.tab=v;save();render();window.scrollTo(0,0)}
+ else if(a==='lang'){const o=['ar','fr','en'];S.lang=o[(o.indexOf(S.lang)+1)%3];save();render()}
+ else if(a==='theme'){const o=['auto','light','dark'];S.theme=o[(o.indexOf(S.theme)+1)%3];save();render()}
+ else if(a==='fav'){const i=S.fav.indexOf(v);if(i>=0)S.fav.splice(i,1);else S.fav.push(v);save();render()}
+ else if(a==='ics')ics(v);
+ else if(a==='q')ask(v);
+ else if(a==='send'){const i=$('#bq');if(i)ask(i.value)}
+ else if(a==='clr'){S.chat=[];save();render()}
+ else if(a==='ds'){S.ds=v;save();render()}});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='bq')ask(e.target.value)});
+function onIn(e){const el=e.target,id=el.id||'';try{
+ if(id.indexOf('m-')===0){S.m[id.slice(2)]=el.value;const d=$('#dl');if(d)d.innerHTML=destCards()}
+ else if(id.indexOf('s-')===0){const k=id.slice(2);S.sf[k]=k==='f'?el.checked:el.value;const d=$('#sl');if(d)d.innerHTML=schCards()}
+ else if(id==='b-c'){const c=C.filter(x=>x.id===el.value)[0];S.b.c=el.value;if(c){S.b.tu=String(c.tu);S.b.lv=String(c.lv)}save();render();return}
+ else if(id.indexOf('b-')===0){S.b[id.slice(2)]=el.value;const d=$('#bo');if(d)d.innerHTML=budOut()}
+ else return;save();}catch(err){showErr(err.message)}}
+document.addEventListener('input',onIn);document.addEventListener('change',onIn);
+
+/* ---------- Init & PWA ---------- */
+load();
+try{const mf={name:'Daliluk',short_name:'Daliluk',display:'standalone',start_url:'./',background_color:'#12305c',theme_color:'#12305c'};
+ const l=document.createElement('link');l.rel='manifest';l.href=URL.createObjectURL(new Blob([JSON.stringify(mf)],{type:'application/manifest+json'}));document.head.appendChild(l);}catch(e){}
+if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+render();
+</script>
+</body>
+</html>
